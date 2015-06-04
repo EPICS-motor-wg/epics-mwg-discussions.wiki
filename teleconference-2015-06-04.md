@@ -4,12 +4,17 @@
 
 ## Agenda
 
-* Welcome
 * Get connected
-* Can we improve on the teleconference software?
+* Welcome
+* Administrative
+  * Working Group Structure
+  * Tools for the working group to use
+  * GitHub workflow
+  * Next meeting
+  * Can we improve on the teleconference software?
 * Objectives
-* Working Group Structure
-* Tools for the working group to use
-* GitHub workflow
-* Next meeting
-
+  * Describe the future of EPICS motion control support
+* Discussions
+  * Mark's Strawman document
+  * Torsten's document
+* Action items
